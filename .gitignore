@@ -1,0 +1,37 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Arquivos de dados
+*.csv
+*.xlsx
+*.xls
+
+# Cache do projeto
+.cache_processados.pkl
+
+# Arquivos de planilhas
+arquivos/planilhas/analitico/*.csv
+arquivos/planilhas/relatorio/*.csv
+arquivos/planilhas/relatorio/*.xlsx
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
