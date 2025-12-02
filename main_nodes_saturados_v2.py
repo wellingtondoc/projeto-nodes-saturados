@@ -242,7 +242,7 @@ for serie in series:
             df = df[colunas_desejadas]
             
             # Preencher NODE_ALIAS vazio com valores de NODE
-            df['NODE_ALIAS'] = df['NODE_ALIAS'].fillna(df['NODE'])
+            df['NODE_ALIAS'] = df['NODE_ALIAS'].str.lstrip('_').fillna(df['NODE'])
             
             # Substituir ponto por vírgula na coluna MEDIA_PICO_PORTAS_COLETADAS
             df['MEDIA_PICO_PORTAS_COLETADAS'] = df['MEDIA_PICO_PORTAS_COLETADAS'].astype(str).str.replace('.', ',')

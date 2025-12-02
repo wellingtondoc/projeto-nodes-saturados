@@ -1,37 +1,30 @@
-# Cache do Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-.Python
-
-# Ambientes virtuais
 venv/
 env/
 ENV/
 
-# Arquivos de dados
-*.csv
-*.xlsx
-*.xls
-
-# Cache do projeto
-.cache_processados.pkl
-
-# Arquivos de planilhas
-arquivos/planilhas/analitico/*.csv
-arquivos/planilhas/relatorio/*.csv
-arquivos/planilhas/relatorio/*.xlsx
-
-# IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Logs
+logs/
 *.log
 
-# Sistema
+# Debug
+debug/
+*.png
+page_debug.html
+
+# Dados sensíveis
+cookies.json
+*.csv
+*.xlsx
+
+# Banco de dados
+DB/
+
+# Outros arquivos temporários
 .DS_Store
-Thumbs.db
+*.swp
+*.swo
